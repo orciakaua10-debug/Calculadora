@@ -1,0 +1,31 @@
+# Compiled Java classes
+*.class
+
+# Generated artifacts
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.log
+/target/ # Maven output directory
+/build/  # Gradle output directory
+
+# IDE-specific files and directories
+.idea/         # IntelliJ IDEA project files
+.project       # Eclipse project files
+.classpath     # Eclipse project files
+.settings/     # Eclipse project files
+*.iml          # IntelliJ IDEA module files
+.vscode/       # VS Code configuration files
+nbproject/     # NetBeans project files
+*.swp          # Vim swap files
+
+# Operating System files
+.DS_Store      # macOS files
+Thumbs.db      # Windows files
+
+# Project-specific configurations that should not be committed (e.g., local passwords)
+# Uncomment or add as needed
+# /src/main/resources/application.properties.local 
+# /config/*.local
